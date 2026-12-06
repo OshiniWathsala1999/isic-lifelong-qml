@@ -38,13 +38,13 @@ def main() -> None:
     for r in runs:
         a = r["args"]
         rows.append({
-            "run": r["run"], "model": a["model"], "rehearsal_pct": round(a["rehearsal"] * 100),
+            "run": r["run"], "config": r.get("config", r["run"]), "model": a["model"], "rehearsal_pct": round(a["rehearsal"] * 100),
             "layers": a["layers"] if a["model"] == "quantum" else None,
             "shots": a["shots"], "params": r["trainable_params"],
             "avg_accuracy": round(r["avg_accuracy"], 4), "avg_forgetting": round(r["avg_forgetting"], 4),
             "final_bacc_all_6": round(r["overall_bacc_seen"][-1], 4), "minutes": round(r["seconds"] / 60, 1),
         })
-    df = pd.DataFrame(rows).sort_values(["model", "shots", "rehearsal_pct"], na_position="first")
+    df = pd.DataFrame(rows).sort_values(["config", "rehearsal_pct"])
     df.to_csv(RESULTS / "summary.csv", index=False)
     print(df.to_string(index=False))
 
@@ -62,7 +62,7 @@ def main() -> None:
     # Rehearsal curves (exact expectation values only)
     exact = df[df["shots"].isna()]
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
-    for model, g in exact.groupby("model"):
+    for model, g in exact.groupby("config"):
         g = g.sort_values("rehearsal_pct")
         axes[0].plot(g["rehearsal_pct"], g["avg_accuracy"], marker="o", label=model)
         axes[1].plot(g["rehearsal_pct"], g["avg_forgetting"], marker="o", label=model)

@@ -39,13 +39,19 @@ from models import build_model, count_params
 RESULTS_DIR = ROOT / "results"
 
 
-def run_name(args) -> str:
-    name = f"{args.model}_reh{int(round(args.rehearsal * 100)):03d}"
-    if args.model == "quantum":
-        name += f"_L{args.layers}"
-        if args.shots:
-            name += f"_shots{args.shots}_{args.shot_mode}"
+def config_name(args, epochs: int, lr: float) -> str:
+    """Everything except the rehearsal share, so runs of one configuration can be grouped."""
+    name = args.model
+    if args.model in ("quantum", "matched"):
+        name += f"_L{args.layers}" + ("_ru" if args.reupload else "")
+    if args.model == "quantum" and args.shots:
+        name += f"_shots{args.shots}_{args.shot_mode}"
+    name += f"_e{epochs}_lr{lr:g}"
     return name + (f"_{args.tag}" if args.tag else "")
+
+
+def run_name(args, epochs: int, lr: float) -> str:
+    return f"{config_name(args, epochs, lr)}_reh{int(round(args.rehearsal * 100)):03d}"
 
 
 def batches(n: int, batch_size: int, shuffle: bool, rng: np.random.Generator):
@@ -94,6 +100,7 @@ def main() -> None:
     p.add_argument("--lr", type=float, default=None, help="default 5e-3 heads, 1e-4 resnet")
     p.add_argument("--batch-size", type=int, default=64)
     p.add_argument("--layers", type=int, default=3, help="StronglyEntanglingLayers depth (quantum)")
+    p.add_argument("--reupload", action="store_true", help="data re-uploading in the circuit (quantum)")
     p.add_argument("--shots", type=int, default=None, help="finite shots for the quantum head")
     p.add_argument("--shot-mode", choices=["sampled", "device"], default="sampled")
     p.add_argument("--no-class-weights", action="store_true", help="plain cross-entropy")
@@ -111,7 +118,7 @@ def main() -> None:
     device = get_device() if is_resnet else torch.device("cpu")
 
     set_seed(args.seed)
-    name = run_name(args)
+    name = run_name(args, epochs, lr)
     log = get_logger(name)
     cfg = load_task_config()
     n_tasks = len(cfg["tasks"])
@@ -130,7 +137,7 @@ def main() -> None:
         test["X"] = (test["X"] - mu) / sd
 
     model = build_model(args.model, n_layers=args.layers, shots=args.shots, shot_mode=args.shot_mode,
-                        pretrained=not args.no_pretrained).to(device)
+                        pretrained=not args.no_pretrained, reupload=args.reupload).to(device)
     log.info("Trainable parameters: %d %s", count_params(model),
              {g: sum(p.numel() for p in ps) for g, ps in model.param_groups().items()})
     optimiser = torch.optim.Adam(model.parameters(), lr=lr)
@@ -201,7 +208,7 @@ def main() -> None:
 
     RESULTS_DIR.mkdir(exist_ok=True)
     result = {
-        "run": name, "args": vars(args), "epochs": epochs, "lr": lr, "seed": args.seed,
+        "run": name, "config": config_name(args, epochs, lr), "args": vars(args), "epochs": epochs, "lr": lr, "seed": args.seed,
         "tasks": cfg["tasks"], "trainable_params": count_params(model),
         "R": R.tolist(), "avg_accuracy": avg_acc, "avg_forgetting": avg_forget,
         "forgetting_per_task": forgetting, "overall_bacc_seen": overall,

@@ -36,6 +36,8 @@ class QuantumHead(nn.Module):
        single-qubit rotation Rot(phi, theta, omega) to every qubit (3 trainable angles per qubit)
        followed by a ring of CNOTs, so information from all 8 inputs is mixed across all qubits.
        Trainable quantum parameters: n_layers * 8 * 3.
+       With reupload=True the encoding is repeated before every layer (data re-uploading), which
+       makes the circuit more expressive without adding any trainable parameters.
     4. Measurement: the expectation value <Z> of the Pauli-Z operator is measured on qubits 0 to 5,
        one qubit per class. Each value lies in [-1, 1]. Qubits 6 and 7 are not measured but still
        take part in the entangling layers, giving the circuit extra working space.
@@ -47,9 +49,11 @@ class QuantumHead(nn.Module):
     backpropagation). With a finite number of shots see `shot_mode` below.
     """
 
-    def __init__(self, n_layers: int = 3, shots: int | None = None, shot_mode: str = "sampled"):
+    def __init__(self, n_layers: int = 3, shots: int | None = None, shot_mode: str = "sampled",
+                 reupload: bool = False):
         super().__init__()
         self.n_layers = n_layers
+        self.reupload = reupload
         self.shots = shots
         self.shot_mode = shot_mode
         self.compress = nn.Linear(FEATURE_DIM, N_QUBITS)
@@ -65,8 +69,13 @@ class QuantumHead(nn.Module):
 
         @qml.qnode(dev, interface="torch", diff_method=diff)
         def circuit(inputs, weights):
-            qml.AngleEmbedding(inputs, wires=range(N_QUBITS), rotation="Y")
-            qml.StronglyEntanglingLayers(weights, wires=range(N_QUBITS))
+            if reupload:
+                for layer in range(n_layers):
+                    qml.AngleEmbedding(inputs, wires=range(N_QUBITS), rotation="Y")
+                    qml.StronglyEntanglingLayers(weights[layer:layer + 1], wires=range(N_QUBITS))
+            else:
+                qml.AngleEmbedding(inputs, wires=range(N_QUBITS), rotation="Y")
+                qml.StronglyEntanglingLayers(weights, wires=range(N_QUBITS))
             return [qml.expval(qml.PauliZ(w)) for w in range(N_CLASSES)]
 
         weight_shapes = {"weights": qml.StronglyEntanglingLayers.shape(n_layers=n_layers, n_wires=N_QUBITS)}
@@ -157,9 +166,10 @@ class ResNetClassifier(nn.Module):
         return {"head": head, "backbone": [p for p in self.net.parameters() if id(p) not in head_ids]}
 
 
-def build_model(kind: str, n_layers: int = 3, shots=None, shot_mode="sampled", pretrained=True):
+def build_model(kind: str, n_layers: int = 3, shots=None, shot_mode="sampled", pretrained=True,
+                reupload: bool = False):
     if kind == "quantum":
-        return QuantumHead(n_layers=n_layers, shots=shots, shot_mode=shot_mode)
+        return QuantumHead(n_layers=n_layers, shots=shots, shot_mode=shot_mode, reupload=reupload)
     if kind == "matched":
         target = count_params(QuantumHead(n_layers=n_layers))
         return MatchedClassicalHead(hidden=match_hidden(target))
