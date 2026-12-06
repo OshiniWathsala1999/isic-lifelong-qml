@@ -214,7 +214,8 @@ def main() -> None:
 
     RESULTS_DIR.mkdir(exist_ok=True)
     result = {
-        "run": name, "config": config_name(args, epochs, lr), "args": vars(args), "epochs": epochs, "lr": lr, "seed": args.seed,
+        "run": name, "config": config_name(args, epochs, lr), "args": vars(args),
+        "group_sizes": {g: sum(p.numel() for p in ps) for g, ps in model.param_groups().items()}, "epochs": epochs, "lr": lr, "seed": args.seed,
         "tasks": cfg["tasks"], "trainable_params": count_params(model),
         "R": R.tolist(), "avg_accuracy": avg_acc, "avg_forgetting": avg_forget,
         "forgetting_per_task": forgetting, "overall_bacc_seen": overall,

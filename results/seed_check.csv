@@ -1,0 +1,3 @@
+base_config,rehearsal_pct,n_seeds,acc_mean,acc_sd,forget_mean,forget_sd
+matched_L3_linear_e20_lr0.01,20,3,0.5132,0.015,0.3362,0.0442
+quantum_L3_ru_linear_e20_lr0.01,20,3,0.3888,0.055,0.2806,0.0405
