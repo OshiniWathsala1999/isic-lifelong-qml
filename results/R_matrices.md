@@ -1,24 +1,114 @@
-### matched_reh000
+### matched_L3_linear_e20_lr0.01_reh000
 
 | after task \ test task | T1 | T2 | T3 |
 |---|---|---|---|
-| T1 | 0.879 | 0.000 | 0.000 |
-| T2 | 0.000 | 0.738 | 0.000 |
-| T3 | 0.002 | 0.016 | 0.830 |
+| T1 | 0.870 | 0.000 | 0.000 |
+| T2 | 0.000 | 0.819 | 0.000 |
+| T3 | 0.000 | 0.000 | 0.834 |
 
-Average accuracy 0.283, average forgetting 0.799
+Average accuracy 0.278, average forgetting 0.844
 
-### quantum_reh000_L3
+### matched_L3_linear_e20_lr0.01_reh005
 
 | after task \ test task | T1 | T2 | T3 |
 |---|---|---|---|
-| T1 | 0.513 | 0.000 | 0.000 |
-| T2 | 0.018 | 0.488 | 0.008 |
-| T3 | 0.004 | 0.000 | 0.494 |
+| T1 | 0.870 | 0.000 | 0.000 |
+| T2 | 0.409 | 0.761 | 0.000 |
+| T3 | 0.349 | 0.134 | 0.751 |
 
-Average accuracy 0.166, average forgetting 0.498
+Average accuracy 0.411, average forgetting 0.574
 
-### resnet_reh000
+### matched_L3_linear_e20_lr0.01_reh010
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.870 | 0.000 | 0.000 |
+| T2 | 0.443 | 0.682 | 0.000 |
+| T3 | 0.487 | 0.302 | 0.695 |
+
+Average accuracy 0.495, average forgetting 0.381
+
+### matched_L3_linear_e20_lr0.01_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.870 | 0.000 | 0.000 |
+| T2 | 0.589 | 0.619 | 0.000 |
+| T3 | 0.447 | 0.280 | 0.772 |
+
+Average accuracy 0.500, average forgetting 0.381
+
+### matched_L3_linear_e20_lr0.01_reh100
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.870 | 0.000 | 0.000 |
+| T2 | 0.699 | 0.611 | 0.000 |
+| T3 | 0.648 | 0.458 | 0.674 |
+
+Average accuracy 0.593, average forgetting 0.188
+
+### quantum_L3_linear_e20_lr0.01_reh000
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.838 | 0.000 | 0.001 |
+| T2 | 0.007 | 0.658 | 0.000 |
+| T3 | 0.000 | 0.000 | 0.867 |
+
+Average accuracy 0.289, average forgetting 0.748
+
+### quantum_L3_ru_linear_e20_lr0.01_reh000
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.835 | 0.000 | 0.000 |
+| T2 | 0.002 | 0.728 | 0.000 |
+| T3 | 0.000 | 0.000 | 0.831 |
+
+Average accuracy 0.277, average forgetting 0.781
+
+### quantum_L3_ru_linear_e20_lr0.01_reh005
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.835 | 0.000 | 0.000 |
+| T2 | 0.463 | 0.340 | 0.000 |
+| T3 | 0.334 | 0.166 | 0.512 |
+
+Average accuracy 0.337, average forgetting 0.337
+
+### quantum_L3_ru_linear_e20_lr0.01_reh010
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.835 | 0.000 | 0.000 |
+| T2 | 0.573 | 0.508 | 0.000 |
+| T3 | 0.327 | 0.139 | 0.624 |
+
+Average accuracy 0.363, average forgetting 0.439
+
+### quantum_L3_ru_linear_e20_lr0.01_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.835 | 0.000 | 0.000 |
+| T2 | 0.668 | 0.303 | 0.000 |
+| T3 | 0.499 | 0.130 | 0.689 |
+
+Average accuracy 0.439, average forgetting 0.254
+
+### quantum_L3_ru_linear_e20_lr0.01_reh100
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.835 | 0.000 | 0.000 |
+| T2 | 0.675 | 0.433 | 0.000 |
+| T3 | 0.488 | 0.186 | 0.598 |
+
+Average accuracy 0.424, average forgetting 0.297
+
+### resnet_e5_lr0.0001_reh000
 
 | after task \ test task | T1 | T2 | T3 |
 |---|---|---|---|
@@ -27,3 +117,43 @@ Average accuracy 0.166, average forgetting 0.498
 | T3 | 0.000 | 0.000 | 0.980 |
 
 Average accuracy 0.327, average forgetting 0.943
+
+### resnet_e5_lr0.0001_reh005
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.965 | 0.000 | 0.000 |
+| T2 | 0.600 | 0.871 | 0.000 |
+| T3 | 0.460 | 0.415 | 0.841 |
+
+Average accuracy 0.572, average forgetting 0.481
+
+### resnet_e5_lr0.0001_reh010
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.965 | 0.000 | 0.000 |
+| T2 | 0.529 | 0.885 | 0.000 |
+| T3 | 0.708 | 0.602 | 0.886 |
+
+Average accuracy 0.732, average forgetting 0.270
+
+### resnet_e5_lr0.0001_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.965 | 0.000 | 0.000 |
+| T2 | 0.789 | 0.875 | 0.000 |
+| T3 | 0.827 | 0.687 | 0.822 |
+
+Average accuracy 0.779, average forgetting 0.163
+
+### resnet_e5_lr0.0001_reh100
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.965 | 0.000 | 0.000 |
+| T2 | 0.817 | 0.878 | 0.000 |
+| T3 | 0.766 | 0.887 | 0.877 |
+
+Average accuracy 0.844, average forgetting 0.095
