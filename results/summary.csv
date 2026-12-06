@@ -1,0 +1,4 @@
+run,model,rehearsal_pct,layers,shots,params,avg_accuracy,avg_forgetting,final_bacc_all_6,minutes
+matched_reh000,matched,0,,,4170,0.2826,0.7994,0.2826,0.1
+quantum_reh000_L3,quantum,0,3.0,,4177,0.166,0.4979,0.166,2.8
+resnet_reh000,resnet,0,,,11179590,0.3266,0.943,0.3266,2.4

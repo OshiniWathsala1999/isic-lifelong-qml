@@ -1,0 +1,29 @@
+2026-12-06 13:13:17,406 | INFO | Run resnet_reh000 | tasks [['BCC', 'MEL'], ['DF', 'BKL'], ['NV', 'VASC']] | rehearsal 0.00 | epochs 5 | lr 0.0001 | device cuda
+2026-12-06 13:15:06,753 | INFO | Trainable parameters: 11179590 {'head': 3078, 'backbone': 11176512}
+2026-12-06 13:15:06,756 | INFO | Task 1: 1301 training samples, per class [411, 890, 0, 0, 0, 0]
+2026-12-06 13:15:13,579 | INFO | Task 1 epoch 1/5 loss 1.0497 grad norms {'head': 7.867, 'backbone': 4.2246}
+2026-12-06 13:15:17,669 | INFO | Task 1 epoch 2/5 loss 0.2006 grad norms {'head': 1.6899, 'backbone': 3.5436}
+2026-12-06 13:15:21,935 | INFO | Task 1 epoch 3/5 loss 0.1096 grad norms {'head': 0.9641, 'backbone': 2.7518}
+2026-12-06 13:15:26,080 | INFO | Task 1 epoch 4/5 loss 0.0809 grad norms {'head': 0.7529, 'backbone': 2.5267}
+2026-12-06 13:15:30,252 | INFO | Task 1 epoch 5/5 loss 0.0442 grad norms {'head': 0.4465, 'backbone': 1.8589}
+2026-12-06 13:15:32,397 | INFO | After task 1: R row [0.9649, 0.0, 0.0] | balanced acc on all seen classes 0.9649
+2026-12-06 13:15:32,397 | INFO | Task 2: 971 training samples, per class [0, 0, 92, 879, 0, 0]
+2026-12-06 13:15:35,817 | INFO | Task 2 epoch 1/5 loss 2.7819 grad norms {'head': 14.4842, 'backbone': 9.9328}
+2026-12-06 13:15:38,987 | INFO | Task 2 epoch 2/5 loss 0.6252 grad norms {'head': 5.729, 'backbone': 4.1685}
+2026-12-06 13:15:42,142 | INFO | Task 2 epoch 3/5 loss 0.2397 grad norms {'head': 2.4307, 'backbone': 4.169}
+2026-12-06 13:15:45,308 | INFO | Task 2 epoch 4/5 loss 0.0913 grad norms {'head': 1.122, 'backbone': 1.69}
+2026-12-06 13:15:48,600 | INFO | Task 2 epoch 5/5 loss 0.0736 grad norms {'head': 1.1781, 'backbone': 3.0343}
+2026-12-06 13:15:50,945 | INFO | After task 2: R row [0.0, 0.9211, 0.0] | balanced acc on all seen classes 0.4606
+2026-12-06 13:15:50,945 | INFO | Task 3: 5478 training samples, per class [0, 0, 0, 0, 5364, 114]
+2026-12-06 13:16:09,456 | INFO | Task 3 epoch 1/5 loss 0.8832 grad norms {'head': 6.5688, 'backbone': 4.7004}
+2026-12-06 13:16:28,493 | INFO | Task 3 epoch 2/5 loss 0.0910 grad norms {'head': 1.31, 'backbone': 2.284}
+2026-12-06 13:16:48,399 | INFO | Task 3 epoch 3/5 loss 0.0686 grad norms {'head': 1.0144, 'backbone': 2.3089}
+2026-12-06 13:17:08,048 | INFO | Task 3 epoch 4/5 loss 0.0391 grad norms {'head': 0.6178, 'backbone': 1.1676}
+2026-12-06 13:17:27,271 | INFO | Task 3 epoch 5/5 loss 0.0187 grad norms {'head': 0.345, 'backbone': 0.686}
+2026-12-06 13:17:29,682 | INFO | After task 3: R row [0.0, 0.0, 0.9799] | balanced acc on all seen classes 0.3266
+2026-12-06 13:17:29,683 | INFO | R =
+[[0.9649 0.     0.    ]
+ [0.     0.9211 0.    ]
+ [0.     0.     0.9799]]
+2026-12-06 13:17:29,684 | INFO | Average accuracy 0.3266 | average forgetting 0.9430 | per task forgetting [0.9649, 0.9211] | time 143s
+2026-12-06 13:17:29,686 | INFO | Saved /content/isic-lifelong-qml/results/resnet_reh000.json
