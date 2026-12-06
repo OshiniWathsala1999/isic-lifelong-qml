@@ -1,0 +1,59 @@
+2026-12-06 13:38:46,931 | INFO | Run quantum_reh020_L3 | tasks [['BCC', 'MEL'], ['DF', 'BKL'], ['NV', 'VASC']] | rehearsal 0.20 | epochs 15 | lr 0.005 | device cpu
+2026-12-06 13:38:47,051 | INFO | Trainable parameters: 4177 {'vqc': 72, 'compress': 4104, 'scale': 1}
+2026-12-06 13:38:47,052 | INFO | Task 1: 1301 training samples, per class [411, 890, 0, 0, 0, 0]
+2026-12-06 13:38:49,650 | INFO | Task 1 epoch 1/15 loss 1.8116 grad norms {'vqc': 0.1815, 'compress': 3.0509, 'scale': 0.0114}
+2026-12-06 13:38:51,450 | INFO | Task 1 epoch 2/15 loss 1.7055 grad norms {'vqc': 0.2224, 'compress': 2.1388, 'scale': 0.0112}
+2026-12-06 13:38:53,131 | INFO | Task 1 epoch 3/15 loss 1.5224 grad norms {'vqc': 0.2689, 'compress': 1.9784, 'scale': 0.0332}
+2026-12-06 13:38:54,815 | INFO | Task 1 epoch 4/15 loss 1.3514 grad norms {'vqc': 0.3014, 'compress': 2.0329, 'scale': 0.0457}
+2026-12-06 13:38:56,458 | INFO | Task 1 epoch 5/15 loss 1.1299 grad norms {'vqc': 0.3476, 'compress': 2.068, 'scale': 0.0684}
+2026-12-06 13:38:58,168 | INFO | Task 1 epoch 6/15 loss 0.9917 grad norms {'vqc': 0.321, 'compress': 2.6692, 'scale': 0.0586}
+2026-12-06 13:38:59,850 | INFO | Task 1 epoch 7/15 loss 0.8826 grad norms {'vqc': 0.3452, 'compress': 3.1648, 'scale': 0.0495}
+2026-12-06 13:39:02,063 | INFO | Task 1 epoch 8/15 loss 0.8132 grad norms {'vqc': 0.3493, 'compress': 3.354, 'scale': 0.0348}
+2026-12-06 13:39:04,340 | INFO | Task 1 epoch 9/15 loss 0.8337 grad norms {'vqc': 0.3423, 'compress': 4.3581, 'scale': 0.0242}
+2026-12-06 13:39:06,334 | INFO | Task 1 epoch 10/15 loss 0.8252 grad norms {'vqc': 0.341, 'compress': 3.9222, 'scale': 0.0183}
+2026-12-06 13:39:08,026 | INFO | Task 1 epoch 11/15 loss 0.7345 grad norms {'vqc': 0.3039, 'compress': 2.9707, 'scale': 0.0222}
+2026-12-06 13:39:09,751 | INFO | Task 1 epoch 12/15 loss 0.6963 grad norms {'vqc': 0.2797, 'compress': 2.3624, 'scale': 0.0234}
+2026-12-06 13:39:11,425 | INFO | Task 1 epoch 13/15 loss 0.6408 grad norms {'vqc': 0.2698, 'compress': 2.5365, 'scale': 0.021}
+2026-12-06 13:39:13,072 | INFO | Task 1 epoch 14/15 loss 0.6269 grad norms {'vqc': 0.3262, 'compress': 2.6583, 'scale': 0.018}
+2026-12-06 13:39:14,773 | INFO | Task 1 epoch 15/15 loss 0.6175 grad norms {'vqc': 0.2873, 'compress': 2.3965, 'scale': 0.0148}
+2026-12-06 13:39:16,068 | INFO | After task 1: R row [0.5126, 0.0, 0.0] | balanced acc on all seen classes 0.5126
+2026-12-06 13:39:16,069 | INFO | Task 2: 1231 training samples, per class [82, 178, 92, 879, 0, 0]
+2026-12-06 13:39:18,193 | INFO | Task 2 epoch 1/15 loss 2.5215 grad norms {'vqc': 1.3428, 'compress': 4.0535, 'scale': 0.2748}
+2026-12-06 13:39:20,505 | INFO | Task 2 epoch 2/15 loss 1.6895 grad norms {'vqc': 0.6178, 'compress': 1.7382, 'scale': 0.019}
+2026-12-06 13:39:22,162 | INFO | Task 2 epoch 3/15 loss 1.6024 grad norms {'vqc': 0.5766, 'compress': 1.8113, 'scale': 0.0161}
+2026-12-06 13:39:23,821 | INFO | Task 2 epoch 4/15 loss 1.5553 grad norms {'vqc': 0.5215, 'compress': 1.6181, 'scale': 0.0181}
+2026-12-06 13:39:25,391 | INFO | Task 2 epoch 5/15 loss 1.5049 grad norms {'vqc': 0.5004, 'compress': 1.6516, 'scale': 0.018}
+2026-12-06 13:39:27,046 | INFO | Task 2 epoch 6/15 loss 1.4782 grad norms {'vqc': 0.5328, 'compress': 1.8396, 'scale': 0.0206}
+2026-12-06 13:39:28,680 | INFO | Task 2 epoch 7/15 loss 1.4769 grad norms {'vqc': 0.588, 'compress': 1.6703, 'scale': 0.0161}
+2026-12-06 13:39:30,304 | INFO | Task 2 epoch 8/15 loss 1.4594 grad norms {'vqc': 0.5322, 'compress': 1.6339, 'scale': 0.0175}
+2026-12-06 13:39:32,473 | INFO | Task 2 epoch 9/15 loss 1.4418 grad norms {'vqc': 0.4586, 'compress': 2.1546, 'scale': 0.0177}
+2026-12-06 13:39:34,689 | INFO | Task 2 epoch 10/15 loss 1.4311 grad norms {'vqc': 0.575, 'compress': 1.9936, 'scale': 0.0191}
+2026-12-06 13:39:36,610 | INFO | Task 2 epoch 11/15 loss 1.3999 grad norms {'vqc': 0.5131, 'compress': 2.0017, 'scale': 0.0225}
+2026-12-06 13:39:38,199 | INFO | Task 2 epoch 12/15 loss 1.3689 grad norms {'vqc': 0.5536, 'compress': 1.6851, 'scale': 0.0232}
+2026-12-06 13:39:39,814 | INFO | Task 2 epoch 13/15 loss 1.3590 grad norms {'vqc': 0.4831, 'compress': 1.7469, 'scale': 0.0227}
+2026-12-06 13:39:41,444 | INFO | Task 2 epoch 14/15 loss 1.3461 grad norms {'vqc': 0.6611, 'compress': 1.8887, 'scale': 0.0244}
+2026-12-06 13:39:43,020 | INFO | Task 2 epoch 15/15 loss 1.3663 grad norms {'vqc': 0.7399, 'compress': 1.9731, 'scale': 0.0199}
+2026-12-06 13:39:44,068 | INFO | After task 2: R row [0.1614, 0.319, 0.0037] | balanced acc on all seen classes 0.2402
+2026-12-06 13:39:44,069 | INFO | Task 3: 5932 training samples, per class [82, 178, 18, 176, 5364, 114]
+2026-12-06 13:39:52,825 | INFO | Task 3 epoch 1/15 loss 1.9606 grad norms {'vqc': 0.9886, 'compress': 4.1739, 'scale': 0.06}
+2026-12-06 13:40:00,159 | INFO | Task 3 epoch 2/15 loss 1.8017 grad norms {'vqc': 0.7518, 'compress': 2.2751, 'scale': 0.0241}
+2026-12-06 13:40:08,788 | INFO | Task 3 epoch 3/15 loss 1.7948 grad norms {'vqc': 0.6539, 'compress': 1.4592, 'scale': 0.0176}
+2026-12-06 13:40:16,226 | INFO | Task 3 epoch 4/15 loss 1.7870 grad norms {'vqc': 0.6364, 'compress': 0.9637, 'scale': 0.0115}
+2026-12-06 13:40:24,698 | INFO | Task 3 epoch 5/15 loss 1.7855 grad norms {'vqc': 0.6109, 'compress': 0.947, 'scale': 0.0143}
+2026-12-06 13:40:32,311 | INFO | Task 3 epoch 6/15 loss 1.7816 grad norms {'vqc': 0.6109, 'compress': 1.1095, 'scale': 0.0151}
+2026-12-06 13:40:40,693 | INFO | Task 3 epoch 7/15 loss 1.7854 grad norms {'vqc': 0.6012, 'compress': 0.9142, 'scale': 0.0134}
+2026-12-06 13:40:48,840 | INFO | Task 3 epoch 8/15 loss 1.7773 grad norms {'vqc': 0.6122, 'compress': 1.2938, 'scale': 0.0162}
+2026-12-06 13:40:56,798 | INFO | Task 3 epoch 9/15 loss 1.7784 grad norms {'vqc': 0.5535, 'compress': 1.0588, 'scale': 0.0174}
+2026-12-06 13:41:05,274 | INFO | Task 3 epoch 10/15 loss 1.7838 grad norms {'vqc': 0.5767, 'compress': 0.9874, 'scale': 0.0143}
+2026-12-06 13:41:12,901 | INFO | Task 3 epoch 11/15 loss 1.7754 grad norms {'vqc': 0.529, 'compress': 1.0624, 'scale': 0.0162}
+2026-12-06 13:41:21,701 | INFO | Task 3 epoch 12/15 loss 1.7713 grad norms {'vqc': 0.5594, 'compress': 0.9123, 'scale': 0.0148}
+2026-12-06 13:41:28,966 | INFO | Task 3 epoch 13/15 loss 1.7792 grad norms {'vqc': 0.5724, 'compress': 0.895, 'scale': 0.0194}
+2026-12-06 13:41:37,783 | INFO | Task 3 epoch 14/15 loss 1.7814 grad norms {'vqc': 0.5016, 'compress': 1.0688, 'scale': 0.0154}
+2026-12-06 13:41:45,043 | INFO | Task 3 epoch 15/15 loss 1.7748 grad norms {'vqc': 0.5209, 'compress': 1.0087, 'scale': 0.0132}
+2026-12-06 13:41:46,072 | INFO | After task 3: R row [0.0702, 0.0591, 0.3613] | balanced acc on all seen classes 0.1635
+2026-12-06 13:41:46,073 | INFO | R =
+[[0.5126 0.     0.    ]
+ [0.1614 0.319  0.0037]
+ [0.0702 0.0591 0.3613]]
+2026-12-06 13:41:46,074 | INFO | Average accuracy 0.1635 | average forgetting 0.3511 | per task forgetting [0.4423, 0.2599] | time 179s
+2026-12-06 13:41:46,075 | INFO | Saved /content/isic-lifelong-qml/results/quantum_reh020_L3.json

@@ -25,6 +25,7 @@ Examples:
 """
 import argparse
 import json
+import math
 import time
 from pathlib import Path
 
@@ -44,6 +45,7 @@ def config_name(args, epochs: int, lr: float) -> str:
     name = args.model
     if args.model in ("quantum", "matched"):
         name += f"_L{args.layers}" + ("_ru" if args.reupload else "")
+        name += f"_{args.readout}" + (f"_a{args.angle_scale:g}" if args.angle_scale != 0.5 else "")
     if args.model == "quantum" and args.shots:
         name += f"_shots{args.shots}_{args.shot_mode}"
     name += f"_e{epochs}_lr{lr:g}"
@@ -101,6 +103,9 @@ def main() -> None:
     p.add_argument("--batch-size", type=int, default=64)
     p.add_argument("--layers", type=int, default=3, help="StronglyEntanglingLayers depth (quantum)")
     p.add_argument("--reupload", action="store_true", help="data re-uploading in the circuit (quantum)")
+    p.add_argument("--readout", choices=["linear", "qubit"], default="linear",
+                   help="linear: <Z> of all 8 qubits -> Linear(8->6); qubit: <Z> of qubit c is class c")
+    p.add_argument("--angle-scale", type=float, default=0.5, help="encoding angles in (-k*pi, k*pi)")
     p.add_argument("--shots", type=int, default=None, help="finite shots for the quantum head")
     p.add_argument("--shot-mode", choices=["sampled", "device"], default="sampled")
     p.add_argument("--no-class-weights", action="store_true", help="plain cross-entropy")
@@ -137,7 +142,8 @@ def main() -> None:
         test["X"] = (test["X"] - mu) / sd
 
     model = build_model(args.model, n_layers=args.layers, shots=args.shots, shot_mode=args.shot_mode,
-                        pretrained=not args.no_pretrained, reupload=args.reupload).to(device)
+                        pretrained=not args.no_pretrained, reupload=args.reupload,
+                        readout=args.readout, angle_scale=args.angle_scale * math.pi).to(device)
     log.info("Trainable parameters: %d %s", count_params(model),
              {g: sum(p.numel() for p in ps) for g, ps in model.param_groups().items()})
     optimiser = torch.optim.Adam(model.parameters(), lr=lr)
