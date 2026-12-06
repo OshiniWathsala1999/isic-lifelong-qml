@@ -1,0 +1,74 @@
+2026-12-06 15:46:45,212 | INFO | Run matched_L3_linear_e20_lr0.01_seed19_reh020 | tasks [['BCC', 'MEL'], ['DF', 'BKL'], ['NV', 'VASC']] | rehearsal 0.20 | epochs 20 | lr 0.01 | device cpu
+2026-12-06 15:46:45,357 | INFO | Trainable parameters: 4230 {'body': 126, 'compress': 4104}
+2026-12-06 15:46:45,357 | INFO | Task 1: 1301 training samples, per class [411, 890, 0, 0, 0, 0]
+2026-12-06 15:46:45,727 | INFO | Task 1 epoch 1/20 loss 1.1921 grad norms {'body': 0.7674, 'compress': 0.5549}
+2026-12-06 15:46:45,773 | INFO | Task 1 epoch 2/20 loss 0.5566 grad norms {'body': 0.4193, 'compress': 0.6542}
+2026-12-06 15:46:45,821 | INFO | Task 1 epoch 3/20 loss 0.3375 grad norms {'body': 0.3003, 'compress': 0.6512}
+2026-12-06 15:46:45,869 | INFO | Task 1 epoch 4/20 loss 0.2590 grad norms {'body': 0.2857, 'compress': 0.7398}
+2026-12-06 15:46:45,917 | INFO | Task 1 epoch 5/20 loss 0.2305 grad norms {'body': 0.2841, 'compress': 0.7269}
+2026-12-06 15:46:45,967 | INFO | Task 1 epoch 6/20 loss 0.2137 grad norms {'body': 0.2454, 'compress': 0.7469}
+2026-12-06 15:46:46,019 | INFO | Task 1 epoch 7/20 loss 0.1595 grad norms {'body': 0.2053, 'compress': 0.5085}
+2026-12-06 15:46:46,056 | INFO | Task 1 epoch 8/20 loss 0.1369 grad norms {'body': 0.2321, 'compress': 0.4976}
+2026-12-06 15:46:46,087 | INFO | Task 1 epoch 9/20 loss 0.1230 grad norms {'body': 0.2286, 'compress': 0.4918}
+2026-12-06 15:46:46,118 | INFO | Task 1 epoch 10/20 loss 0.1151 grad norms {'body': 0.2143, 'compress': 0.4916}
+2026-12-06 15:46:46,150 | INFO | Task 1 epoch 11/20 loss 0.1118 grad norms {'body': 0.2275, 'compress': 0.6176}
+2026-12-06 15:46:46,197 | INFO | Task 1 epoch 12/20 loss 0.1022 grad norms {'body': 0.2017, 'compress': 0.5199}
+2026-12-06 15:46:46,229 | INFO | Task 1 epoch 13/20 loss 0.1163 grad norms {'body': 0.2547, 'compress': 0.6512}
+2026-12-06 15:46:46,260 | INFO | Task 1 epoch 14/20 loss 0.1068 grad norms {'body': 0.2378, 'compress': 0.5448}
+2026-12-06 15:46:46,290 | INFO | Task 1 epoch 15/20 loss 0.0931 grad norms {'body': 0.2054, 'compress': 0.5351}
+2026-12-06 15:46:46,322 | INFO | Task 1 epoch 16/20 loss 0.0804 grad norms {'body': 0.1703, 'compress': 0.4586}
+2026-12-06 15:46:46,353 | INFO | Task 1 epoch 17/20 loss 0.0797 grad norms {'body': 0.2094, 'compress': 0.4244}
+2026-12-06 15:46:46,385 | INFO | Task 1 epoch 18/20 loss 0.0544 grad norms {'body': 0.1708, 'compress': 0.2809}
+2026-12-06 15:46:46,416 | INFO | Task 1 epoch 19/20 loss 0.0576 grad norms {'body': 0.1756, 'compress': 0.2929}
+2026-12-06 15:46:46,447 | INFO | Task 1 epoch 20/20 loss 0.0778 grad norms {'body': 0.2206, 'compress': 0.6299}
+2026-12-06 15:46:46,455 | INFO | After task 1: R row [0.867, 0.0, 0.0] | balanced acc on all seen classes 0.8670
+2026-12-06 15:46:46,455 | INFO | Task 2: 1231 training samples, per class [82, 178, 92, 879, 0, 0]
+2026-12-06 15:46:46,488 | INFO | Task 2 epoch 1/20 loss 2.2218 grad norms {'body': 1.3019, 'compress': 1.4415}
+2026-12-06 15:46:46,518 | INFO | Task 2 epoch 2/20 loss 1.1423 grad norms {'body': 0.6374, 'compress': 1.3933}
+2026-12-06 15:46:46,548 | INFO | Task 2 epoch 3/20 loss 0.9964 grad norms {'body': 0.5979, 'compress': 0.6992}
+2026-12-06 15:46:46,579 | INFO | Task 2 epoch 4/20 loss 0.8869 grad norms {'body': 0.5304, 'compress': 0.7011}
+2026-12-06 15:46:46,609 | INFO | Task 2 epoch 5/20 loss 0.8423 grad norms {'body': 0.5085, 'compress': 0.7139}
+2026-12-06 15:46:46,638 | INFO | Task 2 epoch 6/20 loss 0.7936 grad norms {'body': 0.4662, 'compress': 0.6936}
+2026-12-06 15:46:46,672 | INFO | Task 2 epoch 7/20 loss 0.7162 grad norms {'body': 0.4878, 'compress': 0.6773}
+2026-12-06 15:46:46,703 | INFO | Task 2 epoch 8/20 loss 0.6889 grad norms {'body': 0.4355, 'compress': 0.7568}
+2026-12-06 15:46:46,734 | INFO | Task 2 epoch 9/20 loss 0.6534 grad norms {'body': 0.4606, 'compress': 0.621}
+2026-12-06 15:46:46,766 | INFO | Task 2 epoch 10/20 loss 0.6319 grad norms {'body': 0.4664, 'compress': 0.794}
+2026-12-06 15:46:46,796 | INFO | Task 2 epoch 11/20 loss 0.6476 grad norms {'body': 0.5184, 'compress': 0.6965}
+2026-12-06 15:46:46,827 | INFO | Task 2 epoch 12/20 loss 0.6240 grad norms {'body': 0.5465, 'compress': 0.7793}
+2026-12-06 15:46:46,858 | INFO | Task 2 epoch 13/20 loss 0.6301 grad norms {'body': 0.6017, 'compress': 0.578}
+2026-12-06 15:46:46,888 | INFO | Task 2 epoch 14/20 loss 0.5671 grad norms {'body': 0.4883, 'compress': 0.4957}
+2026-12-06 15:46:46,918 | INFO | Task 2 epoch 15/20 loss 0.5457 grad norms {'body': 0.5391, 'compress': 0.6555}
+2026-12-06 15:46:46,947 | INFO | Task 2 epoch 16/20 loss 0.5105 grad norms {'body': 0.495, 'compress': 0.7501}
+2026-12-06 15:46:46,979 | INFO | Task 2 epoch 17/20 loss 0.5729 grad norms {'body': 0.5555, 'compress': 0.7555}
+2026-12-06 15:46:47,010 | INFO | Task 2 epoch 18/20 loss 0.5394 grad norms {'body': 0.4904, 'compress': 0.4747}
+2026-12-06 15:46:47,038 | INFO | Task 2 epoch 19/20 loss 0.4846 grad norms {'body': 0.4976, 'compress': 0.5395}
+2026-12-06 15:46:47,067 | INFO | Task 2 epoch 20/20 loss 0.4760 grad norms {'body': 0.4792, 'compress': 0.4235}
+2026-12-06 15:46:47,074 | INFO | After task 2: R row [0.5562, 0.6024, 0.0] | balanced acc on all seen classes 0.5793
+2026-12-06 15:46:47,075 | INFO | Task 3: 5932 training samples, per class [82, 178, 18, 176, 5364, 114]
+2026-12-06 15:46:47,222 | INFO | Task 3 epoch 1/20 loss 1.7923 grad norms {'body': 1.3868, 'compress': 1.4755}
+2026-12-06 15:46:47,363 | INFO | Task 3 epoch 2/20 loss 1.2861 grad norms {'body': 1.1689, 'compress': 1.2721}
+2026-12-06 15:46:47,501 | INFO | Task 3 epoch 3/20 loss 1.2136 grad norms {'body': 1.1191, 'compress': 0.9295}
+2026-12-06 15:46:47,635 | INFO | Task 3 epoch 4/20 loss 1.1648 grad norms {'body': 1.0375, 'compress': 0.7343}
+2026-12-06 15:46:47,774 | INFO | Task 3 epoch 5/20 loss 1.1371 grad norms {'body': 1.0507, 'compress': 0.6628}
+2026-12-06 15:46:47,911 | INFO | Task 3 epoch 6/20 loss 1.1445 grad norms {'body': 1.1173, 'compress': 0.897}
+2026-12-06 15:46:48,052 | INFO | Task 3 epoch 7/20 loss 1.0969 grad norms {'body': 1.012, 'compress': 0.719}
+2026-12-06 15:46:48,193 | INFO | Task 3 epoch 8/20 loss 1.0666 grad norms {'body': 1.0009, 'compress': 0.6453}
+2026-12-06 15:46:48,350 | INFO | Task 3 epoch 9/20 loss 1.0206 grad norms {'body': 0.979, 'compress': 0.6167}
+2026-12-06 15:46:48,494 | INFO | Task 3 epoch 10/20 loss 0.9664 grad norms {'body': 0.9547, 'compress': 0.7583}
+2026-12-06 15:46:48,636 | INFO | Task 3 epoch 11/20 loss 0.9949 grad norms {'body': 1.07, 'compress': 1.041}
+2026-12-06 15:46:48,780 | INFO | Task 3 epoch 12/20 loss 1.0069 grad norms {'body': 1.0187, 'compress': 0.9381}
+2026-12-06 15:46:48,917 | INFO | Task 3 epoch 13/20 loss 0.9411 grad norms {'body': 1.0217, 'compress': 0.5494}
+2026-12-06 15:46:49,058 | INFO | Task 3 epoch 14/20 loss 0.9003 grad norms {'body': 0.9947, 'compress': 0.8875}
+2026-12-06 15:46:49,197 | INFO | Task 3 epoch 15/20 loss 0.9768 grad norms {'body': 1.0663, 'compress': 0.6312}
+2026-12-06 15:46:49,354 | INFO | Task 3 epoch 16/20 loss 0.9353 grad norms {'body': 0.9734, 'compress': 0.5508}
+2026-12-06 15:46:49,494 | INFO | Task 3 epoch 17/20 loss 0.8882 grad norms {'body': 1.0049, 'compress': 0.6927}
+2026-12-06 15:46:49,638 | INFO | Task 3 epoch 18/20 loss 0.9603 grad norms {'body': 1.037, 'compress': 0.753}
+2026-12-06 15:46:49,784 | INFO | Task 3 epoch 19/20 loss 0.8938 grad norms {'body': 0.9873, 'compress': 0.7137}
+2026-12-06 15:46:49,919 | INFO | Task 3 epoch 20/20 loss 0.8974 grad norms {'body': 0.9599, 'compress': 0.6335}
+2026-12-06 15:46:49,926 | INFO | After task 3: R row [0.585, 0.2996, 0.7035] | balanced acc on all seen classes 0.5294
+2026-12-06 15:46:49,927 | INFO | R =
+[[0.867  0.     0.    ]
+ [0.5562 0.6024 0.    ]
+ [0.585  0.2996 0.7035]]
+2026-12-06 15:46:49,928 | INFO | Average accuracy 0.5294 | average forgetting 0.2924 | per task forgetting [0.2821, 0.3028] | time 5s
+2026-12-06 15:46:49,929 | INFO | Saved /content/isic-lifelong-qml/results/matched_L3_linear_e20_lr0.01_seed19_reh020.json

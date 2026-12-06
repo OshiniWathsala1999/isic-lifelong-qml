@@ -48,6 +48,26 @@ Average accuracy 0.500, average forgetting 0.381
 
 Average accuracy 0.593, average forgetting 0.188
 
+### matched_L3_linear_e20_lr0.01_seed19_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.867 | 0.000 | 0.000 |
+| T2 | 0.556 | 0.602 | 0.000 |
+| T3 | 0.585 | 0.300 | 0.703 |
+
+Average accuracy 0.529, average forgetting 0.292
+
+### matched_L3_linear_e20_lr0.01_seed20_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.863 | 0.000 | 0.000 |
+| T2 | 0.578 | 0.664 | 0.000 |
+| T3 | 0.455 | 0.400 | 0.676 |
+
+Average accuracy 0.510, average forgetting 0.336
+
 ### quantum_L3_linear_e20_lr0.01_reh000
 
 | after task \ test task | T1 | T2 | T3 |
@@ -107,6 +127,36 @@ Average accuracy 0.439, average forgetting 0.254
 | T3 | 0.488 | 0.186 | 0.598 |
 
 Average accuracy 0.424, average forgetting 0.297
+
+### quantum_L3_ru_linear_e20_lr0.01_seed19_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.843 | 0.000 | 0.002 |
+| T2 | 0.608 | 0.321 | 0.000 |
+| T3 | 0.576 | 0.068 | 0.346 |
+
+Average accuracy 0.330, average forgetting 0.260
+
+### quantum_L3_ru_linear_e20_lr0.01_seed20_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.834 | 0.000 | 0.000 |
+| T2 | 0.549 | 0.505 | 0.000 |
+| T3 | 0.504 | 0.180 | 0.508 |
+
+Average accuracy 0.397, average forgetting 0.327
+
+### quantum_L3_ru_linear_shots1024_sampled_e20_lr0.01_reh020
+
+| after task \ test task | T1 | T2 | T3 |
+|---|---|---|---|
+| T1 | 0.848 | 0.000 | 0.000 |
+| T2 | 0.482 | 0.251 | 0.000 |
+| T3 | 0.576 | 0.063 | 0.567 |
+
+Average accuracy 0.402, average forgetting 0.230
 
 ### resnet_e5_lr0.0001_reh000
 

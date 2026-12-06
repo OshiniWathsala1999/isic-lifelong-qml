@@ -4,12 +4,17 @@ matched_L3_linear_e20_lr0.01_reh005,matched_L3_linear_e20_lr0.01,matched,5,,,423
 matched_L3_linear_e20_lr0.01_reh010,matched_L3_linear_e20_lr0.01,matched,10,,,4230,0.4949,0.3814,0.4949,0.1
 matched_L3_linear_e20_lr0.01_reh020,matched_L3_linear_e20_lr0.01,matched,20,,,4230,0.4999,0.3808,0.4999,0.1
 matched_L3_linear_e20_lr0.01_reh100,matched_L3_linear_e20_lr0.01,matched,100,,,4230,0.5933,0.1877,0.5933,0.1
+matched_L3_linear_e20_lr0.01_seed19_reh020,matched_L3_linear_e20_lr0.01_seed19,matched,20,,,4230,0.5294,0.2924,0.5294,0.1
+matched_L3_linear_e20_lr0.01_seed20_reh020,matched_L3_linear_e20_lr0.01_seed20,matched,20,,,4230,0.5103,0.3355,0.5103,0.1
 quantum_L3_linear_e20_lr0.01_reh000,quantum_L3_linear_e20_lr0.01,quantum,0,3.0,,4230,0.2892,0.7479,0.2892,3.6
 quantum_L3_ru_linear_e20_lr0.01_reh000,quantum_L3_ru_linear_e20_lr0.01,quantum,0,3.0,,4230,0.277,0.7814,0.277,4.7
 quantum_L3_ru_linear_e20_lr0.01_reh005,quantum_L3_ru_linear_e20_lr0.01,quantum,5,3.0,,4230,0.3372,0.3374,0.3372,4.9
 quantum_L3_ru_linear_e20_lr0.01_reh010,quantum_L3_ru_linear_e20_lr0.01,quantum,10,3.0,,4230,0.3632,0.4386,0.3632,4.9
 quantum_L3_ru_linear_e20_lr0.01_reh020,quantum_L3_ru_linear_e20_lr0.01,quantum,20,3.0,,4230,0.439,0.2544,0.439,5.1
 quantum_L3_ru_linear_e20_lr0.01_reh100,quantum_L3_ru_linear_e20_lr0.01,quantum,100,3.0,,4230,0.4241,0.2966,0.4241,7.0
+quantum_L3_ru_linear_e20_lr0.01_seed19_reh020,quantum_L3_ru_linear_e20_lr0.01_seed19,quantum,20,3.0,,4230,0.3301,0.2602,0.3301,5.3
+quantum_L3_ru_linear_e20_lr0.01_seed20_reh020,quantum_L3_ru_linear_e20_lr0.01_seed20,quantum,20,3.0,,4230,0.3974,0.3273,0.3974,5.2
+quantum_L3_ru_linear_shots1024_sampled_e20_lr0.01_reh020,quantum_L3_ru_linear_shots1024_sampled_e20_lr0.01,quantum,20,3.0,1024.0,4230,0.4019,0.2301,0.4019,5.1
 resnet_e5_lr0.0001_reh000,resnet_e5_lr0.0001,resnet,0,,,11179590,0.3266,0.943,0.3266,2.3
 resnet_e5_lr0.0001_reh005,resnet_e5_lr0.0001,resnet,5,,,11179590,0.5719,0.4807,0.5719,2.5
 resnet_e5_lr0.0001_reh010,resnet_e5_lr0.0001,resnet,10,,,11179590,0.7322,0.2695,0.7322,2.5
