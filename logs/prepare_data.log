@@ -1,0 +1,21 @@
+2026-12-06 12:59:10,199 | INFO | Loaded 10015 images. Counts per class:
+class
+NV       6705
+MEL      1113
+BKL      1099
+BCC       514
+AKIEC     327
+VASC      142
+DF        115
+2026-12-06 12:59:10,242 | INFO | Seed 18 | shuffled order: ['BCC', 'MEL', 'DF', 'BKL', 'NV', 'VASC', 'AKIEC'] | dropped: AKIEC
+2026-12-06 12:59:10,242 | INFO | Task sequence: [Basal cell carcinoma, Melanoma] -> [Dermatofibroma, Benign keratosis] -> [Melanocytic nevus, Vascular lesion]
+2026-12-06 12:59:10,276 | INFO | Images per class and split:
+split  test  train
+class             
+BCC     103    411
+MEL     223    890
+DF       23     92
+BKL     220    879
+NV     1341   5364
+VASC     28    114
+2026-12-06 12:59:10,276 | INFO | Train 7750, test 1938. Saved to /content/isic-lifelong-qml/data/splits

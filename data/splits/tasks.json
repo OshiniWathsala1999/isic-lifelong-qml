@@ -1,0 +1,67 @@
+{
+  "seed": 18,
+  "shuffle_method": "numpy.random.default_rng(seed).permutation(ALL_CLASSES)",
+  "original_order": [
+    "MEL",
+    "NV",
+    "BCC",
+    "AKIEC",
+    "BKL",
+    "DF",
+    "VASC"
+  ],
+  "shuffled_order": [
+    "BCC",
+    "MEL",
+    "DF",
+    "BKL",
+    "NV",
+    "VASC",
+    "AKIEC"
+  ],
+  "dropped_class": "AKIEC",
+  "kept_classes": [
+    "BCC",
+    "MEL",
+    "DF",
+    "BKL",
+    "NV",
+    "VASC"
+  ],
+  "label_of": {
+    "BCC": 0,
+    "MEL": 1,
+    "DF": 2,
+    "BKL": 3,
+    "NV": 4,
+    "VASC": 5
+  },
+  "tasks": [
+    [
+      "BCC",
+      "MEL"
+    ],
+    [
+      "DF",
+      "BKL"
+    ],
+    [
+      "NV",
+      "VASC"
+    ]
+  ],
+  "task_names": [
+    [
+      "Basal cell carcinoma",
+      "Melanoma"
+    ],
+    [
+      "Dermatofibroma",
+      "Benign keratosis"
+    ],
+    [
+      "Melanocytic nevus",
+      "Vascular lesion"
+    ]
+  ]
+}

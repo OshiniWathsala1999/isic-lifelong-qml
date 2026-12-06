@@ -1,0 +1,12 @@
+2026-12-06 13:00:54,400 | INFO | Device: cuda
+2026-12-06 13:00:58,888 | INFO | train: batch 1/122
+2026-12-06 13:01:08,123 | INFO | train: batch 21/122
+2026-12-06 13:01:18,428 | INFO | train: batch 41/122
+2026-12-06 13:01:29,365 | INFO | train: batch 61/122
+2026-12-06 13:01:40,791 | INFO | train: batch 81/122
+2026-12-06 13:01:51,928 | INFO | train: batch 101/122
+2026-12-06 13:02:01,370 | INFO | train: batch 121/122
+2026-12-06 13:02:01,601 | INFO | Saved train features: (7750, 512)
+2026-12-06 13:02:03,612 | INFO | test: batch 1/31
+2026-12-06 13:02:13,456 | INFO | test: batch 21/31
+2026-12-06 13:02:18,862 | INFO | Saved test features: (1938, 512)
